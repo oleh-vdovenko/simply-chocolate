@@ -118,6 +118,10 @@
     font-size: 18px;
     line-height: 1.11111;
   }
+  .logo > img {
+    width: 24px;
+    height: 24px;
+  }
   .header-container > nav {
     margin-left: 333px;
   }

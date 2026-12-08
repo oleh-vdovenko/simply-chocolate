@@ -1,0 +1,145 @@
+.hero {
+  padding-bottom: 40px;
+}
+.hero-container * {
+  color: #fff;
+}
+.hero-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  background-image:
+    url(/img/hero/hero-bg.webp),
+    linear-gradient(
+      180deg,
+      rgba(17, 17, 17, 0.2) 0%,
+      rgba(17, 17, 17, 0.8) 100%
+    );
+  background-repeat: no-repeat;
+  background-size: 947px 634px;
+  background-position:
+    right -177px bottom 0px,
+    0 0;
+  border-radius: 30px;
+}
+@media (min-resolution: 192dpi) {
+  .hero-container {
+    background-image:
+      url(/img/hero/hero-bg@2x.webp),
+      linear-gradient(
+        180deg,
+        rgba(17, 17, 17, 0.2) 0%,
+        rgba(17, 17, 17, 0.8) 100%
+      );
+    background-repeat: no-repeat;
+  }
+}
+.hero-container h1 {
+  padding-top: 370px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.hero-links .btn-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.btn-wrap .btn:first-child {
+  padding: 12px 28px;
+  background: #fd9222;
+  transition:
+    background 250ms ease-in-out,
+    color 250ms ease-in-out;
+}
+.btn-wrap .btn:first-child:hover {
+  background: rgba(253, 146, 34, 0.1);
+  color: #fd9222;
+}
+.btn-wrap .btn:last-child {
+  border: 1px solid;
+  padding: 11px 27px;
+  transition:
+    border-color 250ms ease-in-out,
+    color 250ms ease-in-out;
+}
+.btn-wrap .btn:last-child:hover {
+  border-color: #fd9222;
+  color: #fd9222;
+}
+.scroll-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.scroll-btn > span:last-child {
+  background-color: #fff;
+  padding: 8px;
+  border-radius: 19px;
+  transition: background-color 250ms ease-in-out;
+}
+.arrow-down {
+  fill: #fd9222;
+}
+.scroll-btn:hover > span:first-child,
+.scroll-btn:focus > span:first-child {
+  color: #fd9222;
+  transition: color 250ms ease-in-out;
+}
+.scroll-btn:hover > span:last-child,
+.scroll-btn:focus > span:last-child {
+  background-color: #fd9222;
+}
+.scroll-btn:hover .arrow-down,
+.scroll-btn:focus .arrow-down {
+  fill: #fff;
+  transition: fill 250ms ease-in-out;
+}
+
+@media (min-width: 768px) {
+  .hero-container {
+    padding: 40px;
+    background-size: 1376px 915px;
+    background-position:
+      right -245px bottom -37px,
+      0 0;
+  }
+  .hero-container h1 {
+    padding-top: 560px;
+    font-size: 28px;
+    line-height: 1.21429;
+    display: flex;
+    flex-direction: column;
+  }
+  .btn-wrap .btn:first-child {
+    padding: 14px 40px;
+  }
+  .btn-wrap .btn:last-child {
+    padding: 13px 39px;
+  }
+  .hero-links {
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero {
+    padding-bottom: 80px;
+  }
+  .hero-container {
+    background-size: 1253px 836px;
+    background-position:
+      right -47px bottom -131px,
+      0 0;
+  }
+  .hero-container h1 {
+    padding-top: 340px;
+  }
+}
